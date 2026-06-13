@@ -1,0 +1,11 @@
+langchain
+langsmith
+langchain-groq
+python-dotenv
+ipykernel
+sentence-transformers
+transformers
+langchain_community
+bs4
+tiktoken
+pandas
